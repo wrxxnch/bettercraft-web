@@ -1,0 +1,5 @@
+{
+  "name": "BetterCraft Web",
+  "description": "A web-based version of the BetterCraft game (Luanti) using paradust7's WebAssembly port.",
+  "requestFramePermissions": []
+}
